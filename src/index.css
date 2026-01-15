@@ -1,4 +1,8 @@
-/* CSS Reset */
+
+img {
+  width: 90%;
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -9,8 +13,110 @@ ul {
   list-style: none;
 }
 
-img {
-  width: 100%;
+ol {
+  list-style: decimal;
+  padding-left: 1.5rem;
 }
 
-/* Add your CSS below */
+body {
+  max-width: 900px;
+  margin: auto;
+  padding: 1rem;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: rgb(0, 0, 0);
+  font-size: xx-large;
+}
+
+h2 {
+  color: rgb(0, 0, 0);
+  font-size: x-large;
+  border-bottom: 2px solid #8b0000;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+nav a {
+  color: rgb(189, 14, 8);
+  text-decoration: none;
+  margin-right: 1rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 6px;
+}
+
+nav a:hover {
+  background: rgb(182, 173, 173);
+}
+
+header,
+main,
+footer,
+section,
+figure,
+.recipe-description {
+  margin-bottom: 1.5rem;
+}
+
+section {
+  background-color: olive;
+  padding: 1rem;
+  text-align: left;
+  border-radius: 6px;
+}
+
+.ingredients-list {
+  background-color: #fff5f5;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+}
+
+.ingredient-item {
+  margin-bottom: 0.5rem;
+  padding: 0.25rem 0;
+  color: #000000;
+  font-weight: 500;
+}
+
+.instructions-list {
+  background-color: olive;
+  padding: 1rem 2rem;
+  border-left: 4px solid #8b0000;
+}
+
+.instruction-item {
+  margin-bottom: 0.75rem;
+  padding: 0.25rem 0;
+  line-height: 1.6;
+}
+
+.recipe-description {
+  border-left: 4px solid #8b0000;
+  padding-left: 1rem;
+  font-style: italic;
+}
+
+figure {
+  max-width: 500px;
+  margin: auto;
+}
+
+figure img {
+  width: 100%;
+  border: 3px solid #8b0000;
+  border-radius: 8px;
+}
+
+#pozole-caption {
+  font-style: italic;
+  text-align: center;
+  margin-top: 0.5rem;
+  color: #555;
+}
+
+footer {
+  border-top: 2px solid #ccc;
+  padding-top: 1rem;
+  text-align: center;
+}
